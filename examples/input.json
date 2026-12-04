@@ -1,0 +1,9 @@
+{
+  "searchUrls": [
+    "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa"
+  ],
+  "onlyChanges": true,
+  "minPriceDropPct": 3,
+  "maxPagesPerSearch": 3,
+  "maxItems": 200
+}
